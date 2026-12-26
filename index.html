@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>GRAFICoO - Digital Experience Studio</title>
+  <meta name="description" content="GRAFICoO is a Cairo-based digital experience studio crafting brands, websites and 3D experiences.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%2300ff88' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%2300ff88'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="navbar">
+    <a class="brand" href="#" aria-label="GRAFICoO home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 4 50 12l6 19-6 19-18 10-18-10-6-19 6-19Z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M32 13c-10 0-17 8-17 18 0 9 6 17 17 21 11-4 17-12 17-21 0-10-7-18-17-18Zm0 8c6 0 9 5 9 10 0 7-4 11-9 14-5-3-9-7-9-14 0-5 3-10 9-10Z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="32" cy="31" r="3" fill="currentColor"/>
+      </svg>
+      <span class="brand-name">GRAFICoO</span><i></i>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="talk-button" href="#contact">Let's Talk <span>↗</span></a>
+      <button class="menu-button" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <div class="hero-grid"></div>
+      <div class="hero-eyebrow reveal">Digital Experience Studio <span>•</span> Based in Cairo, Egypt</div>
+
+      <div class="lion-stage" aria-label="Neon geometric lion artwork">
+        <div class="orbital orbital-one"></div>
+        <div class="orbital orbital-two"></div>
+        <div class="particles" aria-hidden="true"></div>
+        <svg class="lion" viewBox="0 0 700 700" role="img" aria-label="Wireframe green lion">
+          <defs>
+            <linearGradient id="lionLine" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#dfff00"/>
+              <stop offset=".5" stop-color="#00ff88"/>
+              <stop offset="1" stop-color="#65ff00"/>
+            </linearGradient>
+            <filter id="glow">
+              <feGaussianBlur stdDeviation="5" result="blur"/>
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <g fill="none" stroke="url(#lionLine)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+            <path d="M350 90 295 48l-16 82-64-51 8 92-86-38 38 95-93-6 67 78-99 24 90 55-83 63 110 18-56 90 119-2-25 98 101-69 50 111 50-111 101 69-25-98 119 2-56-90 110-18-83-63 90-55-99-24 67-78-93 6 38-95-86 38 8-92-64 51Z"/>
+            <path d="M350 116c-73 0-132 52-141 130-7 64 20 140 141 294 121-154 148-230 141-294-9-78-68-130-141-130Z"/>
+            <path d="M350 160c-52 0-91 37-91 84 0 59 29 115 91 166 62-51 91-107 91-166 0-47-39-84-91-84Z"/>
+            <path d="M350 205c-30 0-50 21-50 52 0 34 16 64 50 94 34-30 50-60 50-94 0-31-20-52-50-52Z"/>
+            <path d="M350 411v140M350 205v146M300 257l50 94 50-94M259 244l91 107 91-107M209 246l141 105 141-105"/>
+            <path d="M350 351 230 298l120 53 120-53M350 351 180 390l170-39 170 39M350 351 194 474l156-123 156 123M350 351 284 536l66-185 66 185"/>
+            <path d="M209 246 350 351l-141 59M491 246 350 351l141 59M230 298l-51 92M470 298l51 92"/>
+            <circle cx="299" cy="265" r="18"/><circle cx="401" cy="265" r="18"/>
+            <path d="M281 265h36M383 265h36M299 283l51 68 51-68M350 351l-14 28h28Z"/>
+          </g>
+          <g fill="#bfff00" opacity=".9">
+            <circle cx="350" cy="116" r="4"/><circle cx="209" cy="246" r="3"/><circle cx="491" cy="246" r="3"/>
+            <circle cx="230" cy="298" r="3"/><circle cx="470" cy="298" r="3"/><circle cx="350" cy="351" r="5"/>
+          </g>
+        </svg>
+      </div>
+
+      <h1 class="hero-title reveal">
+        <span>We craft digital</span>
+        <span><b>Lions</b> of the web</span>
+      </h1>
+
+      <p class="hero-copy reveal">We're a team of visionary designers, developers, and strategists crafting digital experiences that don't just exist—they dominate.</p>
+      <div class="hero-actions reveal">
+        <a class="button button-primary" href="#projects">See our work <span>↗</span></a>
+        <a class="button button-outline" href="#contact">Start a project <span>→</span></a>
+      </div>
+      <a class="scroll-cue" href="#services"><span class="mouse"></span> Scroll to explore</a>
+    </section>
+
+    <div class="marquee" aria-label="Services marquee">
+      <div class="marquee-track">
+        <span>Branding • Web Design • Development • 3D • Motion • SEO • </span>
+        <span>Branding • Web Design • Development • 3D • Motion • SEO • </span>
+      </div>
+    </div>
+
+    <section class="stats" aria-label="Agency statistics">
+      <article><strong>250+</strong><span>Projects delivered</span></article>
+      <article><strong>38</strong><span>Global awards</span></article>
+      <article><strong>12</strong><span>Countries</span></article>
+      <article><strong>98%</strong><span>Happy clients</span></article>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="section-heading reveal">
+        <p class="kicker">What we do</p>
+        <h2>Services that roar</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <div class="service-icon">01 <span>✦</span></div>
+          <h3>Web design</h3>
+          <p>Immersive websites engineered to turn attention into action.</p>
+          <a href="#contact">Learn more <span>↗</span></a>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon">02 <span>◉</span></div>
+          <h3>Branding</h3>
+          <p>Distinct identities built to make your brand impossible to ignore.</p>
+          <a href="#contact">Learn more <span>↗</span></a>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon">03 <span>⌁</span></div>
+          <h3>Development</h3>
+          <p>Fast, scalable digital products with precision in every interaction.</p>
+          <a href="#contact">Learn more <span>↗</span></a>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon">04 <span>△</span></div>
+          <h3>Motion & 3D</h3>
+          <p>Bold 3D worlds and motion systems that feel alive.</p>
+          <a href="#contact">Learn more <span>↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-heading projects-heading reveal">
+        <p class="kicker">Selected work</p>
+        <h2>Built to dominate</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-orange reveal">
+          <div class="project-art"><div class="art-sculpture"></div><span class="project-no">01</span></div>
+          <div class="project-meta"><div><h3>Lumen</h3><p>Art direction</p></div><span>2026 ↗</span></div>
+        </article>
+        <article class="project-card project-blue reveal">
+          <div class="project-art"><div class="art-void"></div><span class="project-no">02</span></div>
+          <div class="project-meta"><div><h3>Void</h3><p>Architecture</p></div><span>2025 ↗</span></div>
+        </article>
+        <article class="project-card project-green reveal">
+          <div class="project-art"><div class="art-terra"></div><span class="project-no">03</span></div>
+          <div class="project-meta"><div><h3>Terra</h3><p>Packaging</p></div><span>2026 ↗</span></div>
+        </article>
+        <article class="project-card project-silver reveal">
+          <div class="project-art"><div class="art-velocity"></div><span class="project-no">04</span></div>
+          <div class="project-meta"><div><h3>Velocity</h3><p>Automotive</p></div><span>2026 ↗</span></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p class="kicker">Have a vision?</p>
+    <h2>Let's build something legendary</h2>
+    <a class="button button-primary footer-button" href="mailto:hello@graficoo.studio">Start a project <span>↗</span></a>
+    <div class="footer-bottom">
+      <p>© 2026 GRAFICoO Studio</p>
+      <div><a href="#">Instagram</a><a href="#">Behance</a><a href="#">LinkedIn</a></div>
+      <a href="#">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
